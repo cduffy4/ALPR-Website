@@ -1,0 +1,504 @@
+[
+    {
+        "CAM_ID": "Cam_001",
+        "Latitude": 42.0859259,
+        "Longitude": -75.9812307,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located outside Hillside Apartments entrance; leads to M lot",
+        "direction": 30,
+        "image": "assets/images/campusALPR/flock1_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_002",
+        "Latitude": 42.0896486,
+        "Longitude": -75.9790859,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located outside West Entrance; leads to M lot from Clearview Drive",
+        "direction": 97,
+        "image": "assets/images/campusALPR/flock2_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_003",
+        "Latitude": 42.093838,
+        "Longitude": -75.9752742,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located outside North Entrance on the left; next to the baseball stadium and bus stop.",
+        "direction": 140,
+        "image": "assets/images/campusALPR/flock3_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_004",
+        "Latitude": 42.0938044,
+        "Longitude": -75.9749664,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located outside North Entrance on the right; next to the baseball stadium and bus stop.",
+        "direction": 300,
+        "image": "assets/images/campusALPR/flock4_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_005",
+        "Latitude": 42.0951624,
+        "Longitude": -75.9673897,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located at the main North Entrance near the stoplight. It is positioned on the right side of the street if you are looking at campus.",
+        "direction": 150,
+        "image": "assets/images/campusALPR/flock5_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_006",
+        "Latitude": 42.094888,
+        "Longitude": -75.9670458,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located at the main North Entrance near the stoplight. It is positioned on the left side of the street if you are looking at campus.",
+        "direction": 320,
+        "image": "assets/images/campusALPR/flock6_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_007",
+        "Latitude": 42.0931125,
+        "Longitude": -75.9609374,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located at the entrance to Innovative Technologies Complex on the right side of the road.",
+        "direction": 10,
+        "image": "assets/images/campusALPR/flock7_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_008",
+        "Latitude": 42.0835547,
+        "Longitude": -75.9604362,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located at the Southeast corner of the campus on Lehigh Avenue. It is positioned on the right side of the road.",
+        "direction": 240,
+        "image": "assets/images/campusALPR/flock8_image.jpeg" 
+    },
+    {        
+        "CAM_ID": "Cam_009",
+        "Latitude": 42.0960225,
+        "Longitude": -75.9775974,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on the right of Vestal Parkway East outside Dashing Queen Nail and Spa",
+        "direction": 220,
+        "image": "assets/images/downtownALPR/flock9_image.jpeg"
+    
+    },
+    {
+        "CAM_ID": "Cam_010",
+        "Latitude": 42.0974724,
+        "Longitude": -75.9741270,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Vestal Road after exiting New York State Route 201",
+        "direction": 210,
+        "image": "assets/images/downtownALPR/flock10_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_011",
+        "Latitude": 42.1130329,
+        "Longitude": -75.9560065,
+        "camera_type": "Axon",
+        "mount": "Lightpost",
+        "location": "Located next to the Binghamton Pharmacy Building",
+        "direction": 50,
+        "images": [
+            "assets/images/downtownALPR/flock11_image.jpeg",
+            "assets/images/downtownALPR/flock11_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_012",
+        "Latitude": 42.1139273,
+        "Longitude": -75.9546755,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located north of the Binghamton Health Sciences Building on the right side of the road.",
+        "direction": 190,
+        "images": [
+            "assets/images/downtownALPR/flock12_image.jpeg",
+            "assets/images/downtownALPR/flock12_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_013",
+        "Latitude": 42.1121485,
+        "Longitude": -75.9544971,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located east of the Binghamton Health Sciences Building and on the left side of the road",
+        "direction": 325,
+        "images": [
+            "assets/images/downtownALPR/flock13_image.jpeg",
+            "assets/images/downtownALPR/flock13_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_014",
+        "Latitude": 42.1132667,
+        "Longitude": -75.9531232,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located south of the Binghamton Health Sciences Building and right before the traintracks",
+        "direction": 255,
+        "images": [
+            "assets/images/downtownALPR/flock14_image.jpeg",
+            "assets/images/downtownALPR/flock14_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_015",
+        "Latitude": 42.1166233,
+        "Longitude": -75.9486005,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located outside Walmart Supercenter in Johnson City",
+        "direction": 270,
+        "images": [
+            "assets/images/downtownALPR/flock15_image.jpeg",
+            "assets/images/downtownALPR/flock15_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_016",
+        "Latitude": 42.1178964,
+        "Longitude": -75.9476294,
+        "camera_type": "Axon",
+        "mount": "Pole",
+        "location": "Located outside Binghamton University property next to Walmart Supercenter in Johnson City",
+        "direction": 0,
+        "images": [
+            "assets/images/downtownALPR/flock16_image.jpeg",
+            "assets/images/downtownALPR/flock16_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_017",
+        "Latitude": 42.1113718,
+        "Longitude": -75.9451037,
+        "camera_type": "Flock",
+        "mount": "Electrical Pole",
+        "location": "Located on main street near Johnson City First Presbyterian Church",
+        "direction": 285,
+        "images": [
+            "assets/images/downtownALPR/flock17_image.jpeg",
+            "assets/images/downtownALPR/flock17_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_018",
+        "Latitude": 42.1111420,
+        "Longitude": -75.9450286,
+        "camera_type": "Flock",
+        "mount": "Electrical Pole",
+        "location": "Located on main street near Johnson City First Presbyterian Church",
+        "direction": 115,
+        "images": [
+            "assets/images/downtownALPR/flock18_image.jpeg",
+            "assets/images/downtownALPR/flock18_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_019",
+        "Latitude": 42.1146770,
+        "Longitude": -75.9408212,
+        "camera_type": "Flock",
+        "mount": "Pole", 
+        "location": "Located on Downs Avenue across from Judson Avenue",
+        "direction": 290,
+        "images": [
+            "assets/images/downtownALPR/flock19_image.jpeg",
+            "assets/images/downtownALPR/flock19_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_020",
+        "Latitude": 42.0965939,
+        "Longitude": -75.9466233,
+        "camera_type": "Flock",
+        "mount": "Electrical Pole",
+        "location": "Located on Riverside Drive on the left side of the road",
+        "direction": 120,
+        "images": [
+            "assets/images/downtownALPR/flock20_image.jpeg",
+            "assets/images/downtownALPR/flock20_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_021",
+        "Latitude": 42.0966494,
+        "Longitude": -75.9464339,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Riverside Drive on the right side of the road",
+        "direction": 280,
+        "images": [
+            "assets/images/downtownALPR/flock21_image.jpeg",
+            "assets/images/downtownALPR/flock21_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_022",
+        "Latitude": 42.0917165,
+        "Longitude": -75.9459016,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Vestal Parkway East before UClub Binghamton on the river side of the road",
+        "direction": 268,
+        "image": "assets/images/downtownALPR/flock22_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_023",
+        "Latitude": 42.0912480,
+        "Longitude": -75.9456511,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Vestal Parkway East before UClub Binghamton on the residential side of the road, right next to the crossing",
+        "direction": 100,
+        "images": [
+            "assets/images/downtownALPR/flock23_image.jpeg",
+            "assets/images/downtownALPR/flock23_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_025",
+        "Latitude": 42.1068038,
+        "Longitude": -75.9303602,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Clinton Street outside the Mirabito on the right side of the road",
+        "direction": 109,
+        "images": [
+            "assets/images/downtownALPR/flock25_image.jpeg",
+            "assets/images/downtownALPR/flock25_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_026",
+        "Latitude": 42.1068901,
+        "Longitude": -75.9301838,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Clinton Street outside the MIrabito on the left side of the road",
+        "direction": 310,
+        "images": [
+            "assets/images/downtownALPR/flock26_image.jpeg",
+            "assets/images/downtownALPR/flock26_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_027",
+        "Latitude": 42.1035974,
+        "Longitude": -75.9258227,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Thorpe Street in the residential area",
+        "direction": 92,
+        "images": [
+            "assets/images/downtownALPR/flock27_image.jpeg",
+            "assets/images/downtownALPR/flock27_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_028",
+        "Latitude": 42.1022867,
+        "Longitude": -75.9256128,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Edward Street in the residential area",
+        "direction": 3,
+        "images": [
+            "assets/images/downtownALPR/flock28_image.jpeg",
+            "assets/images/downtownALPR/flock28_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_029",
+        "Latitude": 42.0951170,
+        "Longitude": -75.9150918,
+        "camera_type": "Axon",
+        "mount": "Lightpost",
+        "location": "Located outside Binghamton University Downtown Center and across from Twin River Commons Apartments",
+        "direction": 251,
+        "images": [
+            "assets/images/downtownALPR/flock29_image.jpeg",
+            "assets/images/downtownALPR/flock29_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_031",
+        "Latitude": 42.0949924,
+        "Longitude": -75.9120238,
+        "camera_type": "Flock",
+        "mount": "Streetlight",
+        "location": "Located on State Street towards entrance to Vestal Parkway East",
+        "direction": 135,
+        "images": [
+            "assets/images/downtownALPR/flock31_image.jpeg",
+            "assets/images/downtownALPR/flock31_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_032",
+        "Latitude": 42.0907036,
+        "Longitude": -75.9121290,
+        "camera_type": "Flock",
+        "mount": "Scaffolding",
+        "location": "Located on Vestal Parkway East under the overpass, near the United States Post Office",
+        "direction": 60,
+        "image": "assets/images/downtownALPR/flock32_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_033",
+        "Latitude": 42.1103783,
+        "Longitude": -75.9110332,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Front Street right next to the Front / Franklin bus stop",
+        "direction": 355,
+        "images": [
+            "assets/images/downtownALPR/flock33_image.jpeg",
+            "assets/images/downtownALPR/flock33_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_034",
+        "Latitude": 42.1112033,
+        "Longitude": -75.9107669,
+        "camera_type": "Flock",
+        "mount": "Electrical Pole",
+        "location": "Located on Front Street near the intersection",
+        "direction": 170,
+        "images": [
+            "assets/images/downtownALPR/flock34_image.jpeg",
+            "assets/images/downtownALPR/flock34_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_035",
+        "Latitude": 42.1086043,
+        "Longitude": -75.9018465,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Roberts Street outside Town & Country Apartments",
+        "direction": 155,
+        "images": [
+            "assets/images/downtownALPR/flock35_image.jpeg",
+            "assets/images/downtownALPR/flock35_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_036",
+        "Latitude": 42.1103206,
+        "Longitude": -75.9015694,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on Roberts Street and Fredericks Street intersection; outside Town & Country Apartments",
+        "direction": 330,
+        "images": [
+            "assets/images/downtownALPR/flock36_image.jpeg",
+            "assets/images/downtownALPR/flock36_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_038",
+        "Latitude": 42.1000251,
+        "Longitude": -75.8962266,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on the left side of Tompkins Street right after the Tompkins Street Bridge",
+        "direction": 135,
+        "images": [
+            "assets/images/downtownALPR/flock38_image.jpeg",
+            "assets/images/downtownALPR/flock38_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_039",
+        "Latitude": 42.1000037,
+        "Longitude": -75.8960046,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on the right side of Tompkins Street right after the Tompkins Street Bridge",
+        "direction": 320,
+        "images": [
+            "assets/images/downtownALPR/flock39_image.jpeg",
+            "assets/images/downtownALPR/flock39_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_040",
+        "Latitude": 42.1148323,
+        "Longitude": -75.8892416,
+        "mount": "Pole",
+        "location": "Located right before highway entrance to New York State Route 17",
+        "camera_type": "Flock",
+        "direction": 90,
+        "image": "assets/images/downtownALPR/flock40_image.jpeg"
+    },
+    {
+        "CAM_ID": "Cam_041",
+        "Latitude": 42.0973573,
+        "Longitude": -75.8866843,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on the right side of Conklin Avenue right before the Conklin / Bedford Bus Stop",
+        "direction": 30,
+        "images": [
+            "assets/images/downtownALPR/flock41_image.jpeg",
+            "assets/images/downtownALPR/flock41_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_042",
+        "Latitude": 42.0983416,
+        "Longitude": -75.8847139,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on the left side of Conklin Avenue right before Saint Andrew's Catechetical School",
+        "direction": 210,
+        "images": [
+            "assets/images/downtownALPR/flock42_image.jpeg",
+            "assets/images/downtownALPR/flock42_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_043",
+        "Latitude": 42.1005291,
+        "Longitude": -75.8771150,
+        "camera_type": "Flock",
+        "mount": "Pole",
+        "location": "Located on the right side of Conklin Avenue before Felters Road",
+        "direction": 40,
+        "images": [
+            "assets/images/downtownALPR/flock43_image.jpeg",
+            "assets/images/downtownALPR/flock43_image_2.jpeg"
+        ]
+    },
+    {
+        "CAM_ID": "Cam_044",
+        "Latitude": 42.1039222,
+        "Longitude": -75.8723873,
+        "camera_type": "Flock",
+        "location": "Unknown",
+        "mount": "Unknown",
+        "direction": 80,
+        "images": []
+    },
+    {
+        "CAM_ID": "Cam_045",
+        "Latitude": 42.1121236,
+        "Longitude": -75.8984056,
+        "camera_type": "Flock",
+        "mount": "Unknown",
+        "location": "Located on the Brandywine Highway",
+        "direction": 80,
+        "images": []
+    }
+]

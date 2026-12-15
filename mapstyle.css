@@ -1,0 +1,196 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+#map {
+    height: 100vh;
+    width: 100%;
+    transition: width 0.3s ease;
+}
+
+#map.sidebar-open {
+    width: calc(100% - 380px);
+}
+
+#map-filter {
+    position: absolute;
+    top: 150px;
+    left: 10px;
+    z-index: 1000;
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+#map-filter h3 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+}
+
+#map-filter label {
+    display: block;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+.alpr-filter {
+    background: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.alpr-filter strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.alpr-filter label {
+    display: block;
+    margin-top: 5px;
+    cursor: pointer;
+}
+/* Camera Sidebar Style */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 380px;
+    height: 100vh;
+    background-color: #f8f8f8;
+    z-index: 1000;
+    padding: 25px;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    overflow-y: auto;
+    transition: right 0.3s ease;
+}
+
+.sidebar.open {
+    right: 0;
+}
+
+.close-button {
+    float: right;
+    border:none;
+    background:none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#camera-image {
+    width:100%;
+    max-height: 250px;
+    object-fit:contain;
+    border-radius: 8px;
+    margin:15px 0;
+}
+
+#camera-image[src$="NA.jpg"] {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    background-color: #eeeeee;
+}
+
+.camera-info p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    margin: 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.camera-info span {
+    color: #555;
+    text-align: right;
+}
+
+.camera-info h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Camera Gallery */
+.camera-gallery {
+    width: 100%;
+    margin: 15px 0;
+}
+
+#camera-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+    cursor: pointer;
+    
+}
+
+#camera-image:hover {
+    opacity: 0.85;
+}
+
+ .camera-thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.camera-thumbnail {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    cursor: pointer;
+}
+
+.camera-thumbnail:hover {
+    border-color: #007bff;
+}
+
+.camera-thumbnail.active {
+    border-color: #007bff;
+}
+
+/* Mobile Layout */
+@media (max-width: 768px) {
+    .sidebar {
+        top: auto;
+        bottom: -100%;
+        right: 0;
+        width: 100%;
+        height: 65vh;
+        border-radius: 18px 18px 0 0;
+        transition: bottom 0.3s ease;
+    }
+
+    .sidebar.open {
+        bottom: 0;
+        right: 0;
+    }
+
+    #map {
+    transition: height 0.3s ease;
+    }
+
+    #map.sidebar-open {
+    width: 100%;
+    height: 35vh;
+    }
+}
