@@ -1,4 +1,4 @@
-// Initialize Map with Min and Max Zoom Levels in the Binghamton Area // 
+// Initialize Map with Minimum and Maximum Zoom Levels in Binghamton Area //
 // Set Map Bounds to Restrict Panning Outside of Binghamton Area //
 
 const bounds = L.latLngBounds(
@@ -97,12 +97,16 @@ const campusCoordinates = [
 [-75.959191092625204,42.082947886826503]
 ];
 
+// Switch coordinates from [lng, lat] to [lat, lng] for Leaflet for Campus Coordinates
+// Coordinates from Binghamton University GIS 
 const campusCoordsSwitch = campusCoordinates.map(
     ([lng, lat]) => [lat, lng]
 );
 
+//Create Leaflet Polygon for Campus Boundary
 const CampusBoundary = L.polygon(campusCoordsSwitch);
 
+//ITC Coordinates 
 const campusITCCoordinates = [
 [42.094947, -75.961884],
 [42.094797, -75.959070],
@@ -114,8 +118,10 @@ const campusITCCoordinates = [
 [42.094947, -75.961884]
 ];
 
+//Create Leaflet Polygon for ITC Boundary (apart of Binghamton Campus)
 const campusITCBoundary = L.polygon(campusITCCoordinates);
 
+//Add OpenStreetMap and Esri Satellite Imagery Layers to the Map
 const streetLayer =
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
@@ -125,7 +131,7 @@ const satelliteLayer = L.tileLayer('https://services.arcgisonline.com/ArcGIS/res
     attribution: '&copy; Esri'
 });
 
-//Sidebar
+//Sidebar Elements
 
 const sidebar = document.getElementById('camera-sidebar');
 const closeButton = document.getElementById('close-sidebar');
@@ -141,7 +147,7 @@ const cameraLocation = document.getElementById("camera-location");
 const cameraCoordinates = document.getElementById("camera-coordinates");
 const cameraDirection = document.getElementById("camera-direction");
 
-// Create Axon Png for Marker
+// Create Axon PNG for Marker
 const axonIcon = L.icon({
     iconUrl: "assets/images/Axon.png",
     iconSize: [35, 35],
@@ -149,7 +155,7 @@ const axonIcon = L.icon({
     popupAnchor: [0, -17]
 });
 
-// Create Flock Png for Marker
+// Create Flock PNG for Marker
 const flockIcon = L.icon({
     iconUrl: "assets/images/Flock.png",
     iconSize: [35, 35],
@@ -157,7 +163,7 @@ const flockIcon = L.icon({
     popupAnchor: [0, -17]
 });
 
-//
+//If No Image is Available, Display "NA.jpg" Placeholder Image
 cameraImage.addEventListener("error", () => {
     if (!cameraImage.src.endsWith("/NA.jpg")) {
         cameraImage.src = "assets/images/NA.jpg";
@@ -165,13 +171,14 @@ cameraImage.addEventListener("error", () => {
     }
 });
 
-// Update Leaflet when the map changes size
+// Resize the map when the sidebar is opened or closed to ensure proper rendering of the map tiles
 const resizeObserver = new ResizeObserver(() => {
     map.invalidateSize();
 });
 
 resizeObserver.observe(map.getContainer());
 
+//Open camera image in a new tab when clicked
 cameraImage.addEventListener("click", () => {
     if (cameraImage.getAttribute("src")) {
         window.open(cameraImage.src, "_blank", "noopener,noreferrer");
@@ -188,28 +195,7 @@ closeButton.addEventListener('click', () => {
 const campusLayer = L.layerGroup().addTo(map);
 const offCampusLayer = L.layerGroup().addTo(map);
 
-// Check whether a point is inside a polygon.
-// point and polygon coordinates must be in [latitude, longitude] order.
-function isInsidePolygon(point, polygon) {
-    const [lat, lng] = point;
-    let inside = false;
-
-    for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
-        const [latI, lngI] = polygon[i];
-        const [latJ, lngJ] = polygon[j];
-
-        const crossesEdge =
-            (latI > lat) !== (latJ > lat) &&
-            lng < ((lngJ - lngI) * (lat - latI)) / (latJ - latI) + lngI;
-
-        if (crossesEdge) {
-            inside = !inside;
-        }
-    }
-
-    return inside;
-}
-
+// Load ALPR camera locations from JSON file and add markers to the map
 fetch("alpr_locations.json")
     .then(response => {
         if (!response.ok) {
@@ -231,16 +217,13 @@ fetch("alpr_locations.json")
 
             const marker = L.marker(cameraPoint);
 
-            const isOnCampus =
-                isInsidePolygon(cameraPoint, campusCoordsSwitch) ||
-                isInsidePolygon(cameraPoint, campusITCCoordinates);
-
-            if (isOnCampus) {
+            if (alpr_location.onCampus === true) {
                 marker.addTo(campusLayer);
             } else {
                 marker.addTo(offCampusLayer);
             }
 
+            // Set marker icon based on camera type
             if (alpr_location.camera_type === "Axon") {
                 marker.setIcon(axonIcon);
             } else if (alpr_location.camera_type === "Flock") {
@@ -267,7 +250,6 @@ fetch("alpr_locations.json")
                     ? `${alpr_location.direction}°`
                     : "N/A";
 
-                // Camera POV image
                 // Camera image gallery
                 cameraThumbnails.innerHTML = "";
 
@@ -275,6 +257,7 @@ fetch("alpr_locations.json")
                     alpr_location.image ? [alpr_location.image] : []
                 );
 
+                // Show thumbnails only if there are multiple images
                 cameraThumbnails.style.display =  images.length > 1 ? "flex" : "none";
 
                 cameraImage.style.display = "block";
@@ -283,7 +266,8 @@ fetch("alpr_locations.json")
 
                     cameraImage.src = images[0];
                     cameraImage.alt = "POV preview for " + alpr_location.CAM_ID;
-
+                    
+                    // Create thumbnails for each image
                     images.forEach((image, index) => {
 
                         const thumbnail = document.createElement("img");
@@ -318,11 +302,11 @@ fetch("alpr_locations.json")
 
                 }
 
-                // Display sidebar
+                // Display the sidebar and fly to the marker location
                 sidebar.classList.add("open");
                 map.flyTo(marker.getLatLng(), 17, {
-                duration: 1
-                })
+                    duration: 1
+                });
                 map.getContainer().classList.add("sidebar-open");
 
             });
@@ -347,7 +331,7 @@ map.addControl(L.control.layers({
     }
 ));
 
-// Create a Leaflet control for the ALPR filter
+// Create a Leaflet control for the ALPR filter, include radio buttons to select Campus or ALL ALPR cameras, add to map
 const alprFilter = L.control({ position: "topleft" });
 
 alprFilter.onAdd = function () {
